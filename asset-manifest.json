@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/amaan-web-tech-portfolio-2/static/css/main.55f9c43b.css",
+    "main.js": "/amaan-web-tech-portfolio-2/static/js/main.cf003421.js",
+    "static/js/453.e53b5321.chunk.js": "/amaan-web-tech-portfolio-2/static/js/453.e53b5321.chunk.js",
+    "static/media/developer-logo.png": "/amaan-web-tech-portfolio-2/static/media/developer-logo.bef83da43f0d84d5eded.png",
+    "static/media/amaan.jpeg": "/amaan-web-tech-portfolio-2/static/media/amaan.cd7ee33a074e2bd5c966.jpeg",
+    "index.html": "/amaan-web-tech-portfolio-2/index.html",
+    "main.55f9c43b.css.map": "/amaan-web-tech-portfolio-2/static/css/main.55f9c43b.css.map",
+    "main.cf003421.js.map": "/amaan-web-tech-portfolio-2/static/js/main.cf003421.js.map",
+    "453.e53b5321.chunk.js.map": "/amaan-web-tech-portfolio-2/static/js/453.e53b5321.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.55f9c43b.css",
+    "static/js/main.cf003421.js"
+  ]
+}
